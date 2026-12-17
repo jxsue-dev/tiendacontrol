@@ -34,7 +34,9 @@ cd tiendacontrol
 python main.py
 ```
 
-Para ejecutar las pruebas:
+En Windows, si el comando `python` no se reconoce, use `py main.py`. La primera vez se crean en `datos/` los archivos JSON con 12 productos de ejemplo.
+
+Para ejecutar las pruebas (en Windows también `py -m unittest discover tests`):
 
 ```bash
 python -m unittest discover tests
