@@ -3,7 +3,11 @@
 import tkinter as tk
 from tkinter import ttk
 
+from ui.tab_alertas import TabAlertas
+from ui.tab_config import TabConfig
 from ui.tab_inventario import TabInventario
+from ui.tab_reportes import TabReportes
+from ui.tab_ventas import TabVentas
 
 
 class VentanaPrincipal(tk.Tk):
@@ -26,7 +30,14 @@ class VentanaPrincipal(tk.Tk):
         self.pestanas = []
         self.tab_inventario = TabInventario(self.notebook, inventario, self.refrescar_todo)
         self._agregar_pestana(self.tab_inventario, "Inventario")
-        self.tab_alertas = None
+        self.tab_ventas = TabVentas(self.notebook, inventario, ventas, self.refrescar_todo)
+        self._agregar_pestana(self.tab_ventas, "Nueva venta")
+        self.tab_alertas = TabAlertas(self.notebook, inventario)
+        self._agregar_pestana(self.tab_alertas, "Alertas")
+        self.tab_reportes = TabReportes(self.notebook, reportes)
+        self._agregar_pestana(self.tab_reportes, "Reportes")
+        self.tab_config = TabConfig(self.notebook, ventas, self.refrescar_todo)
+        self._agregar_pestana(self.tab_config, "Configuración")
 
         self.notebook.bind("<<NotebookTabChanged>>", self._al_cambiar_pestana)
         self.refrescar_todo()
@@ -60,12 +71,11 @@ class VentanaPrincipal(tk.Tk):
         """Pone el nombre de la tienda en la ventana y el número de alertas en su pestaña."""
         nombre_tienda = self.ventas.obtener_config()["nombre_tienda"]
         self.title(f"TiendaControl — {nombre_tienda}")
-        if self.tab_alertas is not None:
-            cantidad = len(self.inventario.productos_en_alerta())
-            if cantidad > 0:
-                self.notebook.tab(self.tab_alertas, text=f"Alertas ({cantidad})")
-            else:
-                self.notebook.tab(self.tab_alertas, text="Alertas")
+        cantidad = len(self.inventario.productos_en_alerta())
+        if cantidad > 0:
+            self.notebook.tab(self.tab_alertas, text=f"Alertas ({cantidad})")
+        else:
+            self.notebook.tab(self.tab_alertas, text="Alertas")
 
     def refrescar_todo(self):
         """Vuelve a cargar los datos de todas las pestañas (después de un cambio)."""
