@@ -29,7 +29,7 @@ Ayudar a las tiendas de barrio a controlar su inventario, registrar ventas y con
 - No necesita librerías externas.
 
 ```bash
-git clone https://github.com/USUARIO/tiendacontrol.git
+git clone https://github.com/jxsue-dev/tiendacontrol.git
 cd tiendacontrol
 python main.py
 ```
