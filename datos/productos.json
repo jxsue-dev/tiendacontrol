@@ -1,0 +1,110 @@
+[
+  {
+    "codigo": "P001",
+    "nombre": "Arroz 2 kg",
+    "categoria": "Granos",
+    "precio_compra": 2.1,
+    "precio_venta": 2.6,
+    "stock": 25,
+    "stock_minimo": 5
+  },
+  {
+    "codigo": "P002",
+    "nombre": "Azúcar 2 kg",
+    "categoria": "Granos",
+    "precio_compra": 1.8,
+    "precio_venta": 2.25,
+    "stock": 18,
+    "stock_minimo": 5
+  },
+  {
+    "codigo": "P003",
+    "nombre": "Aceite 1 L",
+    "categoria": "Abarrotes",
+    "precio_compra": 2.4,
+    "precio_venta": 2.95,
+    "stock": 12,
+    "stock_minimo": 4
+  },
+  {
+    "codigo": "P004",
+    "nombre": "Leche entera 1 L",
+    "categoria": "Lácteos",
+    "precio_compra": 0.85,
+    "precio_venta": 1.05,
+    "stock": 3,
+    "stock_minimo": 6
+  },
+  {
+    "codigo": "P005",
+    "nombre": "Pan (funda x6)",
+    "categoria": "Panadería",
+    "precio_compra": 0.6,
+    "precio_venta": 0.9,
+    "stock": 4,
+    "stock_minimo": 8
+  },
+  {
+    "codigo": "P006",
+    "nombre": "Huevos (cubeta x30)",
+    "categoria": "Abarrotes",
+    "precio_compra": 3.8,
+    "precio_venta": 4.5,
+    "stock": 10,
+    "stock_minimo": 3
+  },
+  {
+    "codigo": "P007",
+    "nombre": "Atún en lata 180 g",
+    "categoria": "Enlatados",
+    "precio_compra": 1.2,
+    "precio_venta": 1.6,
+    "stock": 0,
+    "stock_minimo": 5
+  },
+  {
+    "codigo": "P008",
+    "nombre": "Cola 1.35 L",
+    "categoria": "Bebidas",
+    "precio_compra": 1.05,
+    "precio_venta": 1.5,
+    "stock": 20,
+    "stock_minimo": 6
+  },
+  {
+    "codigo": "P009",
+    "nombre": "Agua sin gas 1 L",
+    "categoria": "Bebidas",
+    "precio_compra": 0.4,
+    "precio_venta": 0.75,
+    "stock": 30,
+    "stock_minimo": 10
+  },
+  {
+    "codigo": "P010",
+    "nombre": "Fideos 400 g",
+    "categoria": "Abarrotes",
+    "precio_compra": 0.75,
+    "precio_venta": 1.0,
+    "stock": 15,
+    "stock_minimo": 5
+  },
+  {
+    "codigo": "P011",
+    "nombre": "Jabón de tocador",
+    "categoria": "Limpieza",
+    "precio_compra": 0.55,
+    "precio_venta": 0.85,
+    "stock": 14,
+    "stock_minimo": 4
+  },
+  {
+    "codigo": "P012",
+    "nombre": "Papel higiénico x4",
+    "categoria": "Limpieza",
+    "precio_compra": 1.6,
+    "precio_venta": 2.1,
+    "stock": 9,
+    "stock_minimo": 3
+  }
+]
